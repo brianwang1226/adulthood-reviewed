@@ -8,7 +8,9 @@ const MAX_WORDS = 25;
 
 // Winner-study rounds 3-4: premise fresh (rehearsing small talk in the
 // mirror, then answering your own question — 0 hits in used-premises.md
-// for "small talk"/"mirror"/"rehears"/"good, you"). Shells copied: (1) the
+// for "small talk"/"mirror"/"rehears"/"good, you"). One sentence, single
+// line; the quoted greeting carries no sentence-ending punctuation, so the
+// entry stays one sentence. Shells copied: (1) the
 // "One star:" rating-prefix review voice (Rate My Human / One-Star Reviews
 // of Planet Earth); (2) two-beat escalation (rehearsed three times ->
 // panicked and answered my own question); (3) quote-ending winners end on
